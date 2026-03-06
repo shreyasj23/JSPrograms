@@ -1,15 +1,7 @@
 // ️Sort an Array in Ascending Order Using Bubble Sort
 
 const arrr = [0, 1, 2, 4, 7];
-// const arr = [4, 1, 7, 0, 2];
-// const arr = [5, 3, 8, 4, 2];
-// const arr = [15, 33, 8, 54, 2, 1, 7, 100, 300, 5];
 
-// Best Time Complexity O(N)
-// Worst Time Complexity O(N^2)
-
-// const arr = [1, 2, 5, 7, 8, 15, 33, 54, 100, 300];
-// const arr = [300, 100, 54, 33, 15, 8, 7, 5, 2, 1];
 
 function bubbleSortAsc(arr) {
   let loopCount = 0;
@@ -123,3 +115,11 @@ function bubbleSortSwapCount(arr) {
 
 console.log(bubbleSortSwapCount([1, 2, 5, 7, 8, 15, 33, 54, 100, 300]));
 console.log(bubbleSortSwapCount([300, 100, 54, 33, 15, 8, 7, 5, 2, 1]));
+
+
+
+//git add.
+// git commit -m "msg"
+//git branch -M Master
+// git remote add origin https://github.com/shreyasj23/JSPrograms.git
+// git push -u origin master
